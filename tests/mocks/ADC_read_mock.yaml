@@ -1,0 +1,18 @@
+mock_name: ADC_read_mock
+includes:
+  - ADC_read.h
+
+functions:
+  - void, ADCInit
+  - void, ADCPoll
+  - int32_t, ADCReadAvg
+  - void, ADCWrite
+
+
+
+
+      
+
+
+
+

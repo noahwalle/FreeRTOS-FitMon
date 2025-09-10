@@ -1,0 +1,25 @@
+mock_name: wireless_control_mock
+includes:
+  - wireless_control.h
+
+functions:
+  - void, writeJSONObject, char*
+  - void, cmdget, char*
+  - void, cmdToggleDebugMode, char*
+  - void, cmdToggleDisplaySteps, char*
+  - void, cmdToggleUnits, char*
+  - void, cmdSetGoal, char*, uint32_t
+  - void, cmdToggleDisplayGoal, char*
+  - void, cmdReset, char*
+  - void, cmdSetStepCount, char*, uint32_t
+  - void, cmdSetDistance, char*, uint32_t
+
+
+
+
+
+
+
+
+
+

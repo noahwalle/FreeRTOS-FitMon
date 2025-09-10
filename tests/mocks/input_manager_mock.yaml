@@ -1,0 +1,14 @@
+mock_name: input_manager_mock
+includes:
+  - input_manager.h
+
+functions:
+  - void, btnInit
+  - void, buttonTask, void*
+  - void, btnUpdateStateTask, void*
+  - void, switchUpdateTask, void*
+  - void, switchStateUpdateTask, void*
+  - void, setSwitchStatus, bool
+  - bool, getSwitchStatus
+  - void, setDebugMode, bool
+  - bool, getDebugMode

@@ -1,0 +1,14 @@
+mock_name: accl_manager_mock
+includes:
+  - accl_manager.h
+
+functions:
+  - void, acclInit
+  - vector3_t, acclGet
+  - void, acclProcess
+  - void, acclProcessTask, void*
+  - void, acclLogic, vector3_t, bool*
+  - void, accelTask, void*
+  - void, accelLogicTask, void*
+  - void, setStepsTaken, uint32_t
+  - uint32_t, getStepsTaken

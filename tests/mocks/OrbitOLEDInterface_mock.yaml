@@ -1,0 +1,8 @@
+mock_name: OrbitOLEDInterface_mock
+includes:
+  - OrbitOLEDInterface.h
+
+functions:
+  - void, OLEDStringDraw, const char *, uint32_t, uint32_t
+  - void, OLEDInitialise
+  - void, OLEDClear

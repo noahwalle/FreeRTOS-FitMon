@@ -1,0 +1,4 @@
+.cache/
+build/
+openocd-log.txt
+.vscode/settings.json

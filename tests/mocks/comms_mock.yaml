@@ -1,0 +1,21 @@
+mock_name: comms_mock
+includes:
+  - comms.h
+
+functions:
+  - void, commsInit 
+  - void, commsSend, const char*
+  - void, commsReceive, char*, uint32_t
+  - void, writeJSONObject, char*
+  - void, commsJSON, char* , char*
+  - void, processJSONCommand, char*, char*
+  - void, commsTask, void*
+  - void, cmdget, char*
+  - void, cmdToggleDebugMode, char*
+  - void, cmdToggleDisplaySteps, char*
+  - void, cmdToggleUnits, char*
+  - void, cmdSetGoal, char*, uint32_t
+  - void, cmdToggleDisplayGoal, char*
+  - void, cmdReset, char*
+  - void, cmdSetStepCount, char*, uint32_t
+  - void, cmdSetDistance, char*, uint32_t

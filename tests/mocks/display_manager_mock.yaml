@@ -1,0 +1,17 @@
+mock_name: display_manager_mock
+includes:
+  - display_manager.h
+
+functions:
+  - void, displayInit
+  - void, displayTask, void*
+  - void, displayUpdate, uint16_t
+  - void, displaySetFlashMessage, const char*
+  - void, displayResetFlashMessage
+  - void, displaySetMode, displayMode_t
+  - void, displayCycleModeForwards
+  - void, displayCycleModeBackwards
+  - displayMode_t, displayGetMode
+  - void, displaySetUnits, displayUnits_t
+  - void, displayCycleUnits
+  - displayUnits_t, displayGetUnits

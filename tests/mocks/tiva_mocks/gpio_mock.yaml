@@ -1,0 +1,11 @@
+mock_name: gpio_mock
+includes:
+  - gpio.h
+  - <stdint.h>
+
+functions:
+  - void, GPIOPinTypeUART, uint32_t, uint8_t
+  - void, GPIOPinConfigure, uint32_t
+  - void, GPIOPadConfigSet, uint32_t, uint8_t, uint32_t, uint32_t
+  - void, GPIOPinTypeGPIOInput, uint32_t, uint8_t
+  - int32_t, GPIOPinRead, uint32_t, uint8_t

@@ -1,0 +1,8 @@
+mock_name: mutex_mock
+includes:
+  - mutex.h
+
+functions:
+  - SemaphoreHandle_t, mutexInit
+  - void, mutexLock, SemaphoreHandle_t
+  - void, mutexUnlock, SemaphoreHandle_t

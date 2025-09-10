@@ -1,0 +1,7 @@
+mock_name: switch_HAL_mock
+includes:
+  - switch_HAL.h
+
+functions:
+  - void, switchHALInit
+  - bool, switchHALValue

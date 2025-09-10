@@ -1,0 +1,28 @@
+mock_name: workout_mock
+includes:
+  - workout.h
+
+functions:
+  - void, workoutInit
+  - void, workoutTask, void*
+  - void, workoutSetStepsTaken, uint32_t
+  - uint32_t, workoutGetStepsTaken
+  - void, workoutIsStep, vector3_t, bool*
+  - void, workoutSetStartTime, unsigned long
+  - unsigned long, workoutGetStartTime   
+  - void, workoutStartTime   
+  - void, workoutTime 
+  - unsigned long, workoutGetElapsedTime
+  - void, workoutReset  
+  - void, workoutGoalInit
+  - uint32_t, workoutGoalGetNew
+  - void, workoutGoalUpdateTask, void*
+  - uint32_t, workoutGoalGetCurrent
+  - void, workoutGoalSetCurrent, uint32_t
+  - void, workoutGoalPollTask, void*
+  - void, workoutGoalUpdateNew 
+  - void, workoutGoalReached
+
+
+
+

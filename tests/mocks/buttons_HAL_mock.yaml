@@ -1,0 +1,11 @@
+mock_name: buttons_HAL_mock
+includes:
+  - buttons_HAL.h
+  - <stdbool.h>
+
+functions:
+  - void, buttonInitHAL
+  - bool, buttonUpRead
+  - bool, buttonDownRead
+  - bool, buttonLeftRead
+  - bool, buttonRightRead
